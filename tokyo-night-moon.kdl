@@ -1,0 +1,16 @@
+// Tokyo Night Moon (colours from folke/tokyonight.nvim)
+themes {
+    tokyo-night-moon {
+        fg "#c8d3f5"
+        bg "#2f334d"
+        black "#1e2030"
+        red "#ff757f"
+        green "#c3e88d"
+        yellow "#ffc777"
+        blue "#82aaff"
+        magenta "#c099ff"
+        cyan "#86e1fc"
+        white "#c8d3f5"
+        orange "#ff966c"
+    }
+}
